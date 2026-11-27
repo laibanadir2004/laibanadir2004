@@ -39,6 +39,7 @@ I enjoy building practical software, working with data and solving problems step
 
 - 🤖 **[Swiftbot-Dance ](https://github.com/laibanadir2004/swiftbot-dance):** Java program that controls a Swift Bot robot from QR-code dance instructions, validating hexadecimal input and converting it to decimal to drive the robot *(Java, OOP, exception handling)*
 - 📊 **[Brexit Tweets Database](https://github.com/laibanadir2004/brexit-tweets-sql):** imported a CSV dataset of tweets into SQLite and wrote SQL queries to explore and analyse the records *(SQL, SQLite, DB Browser)*
+-  🎮 **[Simon Swift Game](https://github.com/laibanadir2004/Simonswift-Game):** Simon Says memory game for the Swift Bot robot that flashes random colour sequences on its lights and checks the player's button presses, with scoring and continue, restart or quit options *(Java, Eclipse, Swift Bot API, multithreading)*
 
 ### 🌍 Beyond code
 
