@@ -36,7 +36,8 @@ I enjoy building practical software, working with data and solving problems step
 ---
 
 ### 📂 Featured projects
-
+- 👥 **UB8 Buddies** *(in progress, private repository)*: my own web app that helps Brunel students find their coursemates, with sign-in limited to Brunel email addresses so only verified students can join *(Next.js, React, TypeScript, Supabase)*
+- 🌱 **EcoRent** *(Year 2 group project, in progress)*: full-stack web app that helps renters measure and reduce their household energy use, supporting UN SDG 13. Product Owner for Sprint 1 and Scrum Master for Sprint 2 in a five-person Agile team, coding the React front end and Node.js back end *(React, TypeScript, Node.js, SQL, Git)*
 - 🤖 **[Swiftbot-Dance ](https://github.com/laibanadir2004/swiftbot-dance):** Java program that controls a Swift Bot robot from QR-code dance instructions, validating hexadecimal input and converting it to decimal to drive the robot *(Java, OOP, exception handling)*
 - 📊 **[Brexit Tweets Database](https://github.com/laibanadir2004/brexit-tweets-sql):** imported a CSV dataset of tweets into SQLite and wrote SQL queries to explore and analyse the records *(SQL, SQLite, DB Browser)*
 -  🎮 **[Simon Swift Game](https://github.com/laibanadir2004/Simonswift-Game):** Simon Says memory game for the Swift Bot robot that flashes random colour sequences on its lights and checks the player's button presses, with scoring and continue, restart or quit options *(Java, Eclipse, Swift Bot API, multithreading)*
